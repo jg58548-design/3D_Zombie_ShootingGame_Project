@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5032a0de018bc2438e40f394e31057d, type: 3}
+  m_Name: SMG Data
+  m_EditorClassIdentifier: Assembly-CSharp::GunData
+  shotClip: {fileID: 8300000, guid: 5c43116e96fc3e74b9759b425a4eb9cc, type: 3}
+  reloadClip: {fileID: 0}
+  damage: 20
+  startAmmoRemain: 120
+  magCapacity: 30
+  timeBetFire: 0.05
+  reloadTime: 1.8
+  isAutomatic: 1
+  isSpecialWeapon: 1

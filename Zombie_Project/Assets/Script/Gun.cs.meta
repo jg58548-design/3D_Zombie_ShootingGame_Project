@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 7eac2b945dc0b3d4ebcc377dde8080d5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - fireTransform: {instanceID: 0}
+  - gunData: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

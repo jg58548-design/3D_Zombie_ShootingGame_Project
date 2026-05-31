@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 65c0d8bccc04afb4b875d7386bf1ce31
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bloodEffectPrefab: {fileID: 6694542326677786430, guid: 7480a1275e0403442a441966c53abd20, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
